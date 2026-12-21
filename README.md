@@ -104,8 +104,8 @@ AI & Data Science student passionate about AI, self-hosted software, and buildin
 ## 📈 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Fizzy444/watch-together/pull/3) in [Fizzy444/watch-together](https://github.com/Fizzy444/watch-together)
-2. 💪 Opened PR [#3](https://github.com/Fizzy444/watch-together/pull/3) in [Fizzy444/watch-together](https://github.com/Fizzy444/watch-together)
+1. 💪 Opened PR [#4](https://github.com/team-colab-projects/CircleUp/pull/4) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
+2. 🎉 Merged PR [#1](https://github.com/team-colab-projects/CircleUp/pull/1) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
 <!--END_SECTION:activity-->
 
 ---
