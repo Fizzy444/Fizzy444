@@ -104,8 +104,8 @@ AI & Data Science student passionate about AI, self-hosted software, and buildin
 ## 📈 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#59](https://github.com/team-colab-projects/CircleUp/pull/59) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
-2. 💪 Opened PR [#59](https://github.com/team-colab-projects/CircleUp/pull/59) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
+1. 🎉 Merged PR [#63](https://github.com/team-colab-projects/CircleUp/pull/63) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
+2. 🎉 Merged PR [#64](https://github.com/team-colab-projects/CircleUp/pull/64) in [team-colab-projects/CircleUp](https://github.com/team-colab-projects/CircleUp)
 <!--END_SECTION:activity-->
 
 ---
